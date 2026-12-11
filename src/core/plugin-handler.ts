@@ -6,9 +6,9 @@ import type Parser from "tree-sitter";
 
 import { isNodeSource, NodeSource } from "@/common/branded-types";
 import { Trace } from "@/common/decorators";
-import { defined } from "@/common/defined";
 import { Node } from "@/models";
 import type { Config, PluginConfig } from "@/models/config";
+import { assertDefined } from "@/utils";
 
 import CoreError from "./error";
 import Plugin from "./plugin";
@@ -128,7 +128,7 @@ class PluginHandler {
       );
 
     const plugin = this.plugins.get(ext);
-    defined(plugin);
+    assertDefined(plugin);
 
     return plugin.references(node);
   }
@@ -181,7 +181,7 @@ class PluginHandler {
       );
 
     const plugin = this.plugins.get(ext);
-    defined(
+    assertDefined(
       plugin,
       new CoreError(
         "CORE_UNDEFINED_INSTANCE",
