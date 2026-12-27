@@ -1,6 +1,6 @@
 # L'étant
 
-L'étant is a short for _les étant_, meaning "The Beings" in French.
+L'étant is a short for _les étant_, meaning "The Being" in French.
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?logo=opensourceinitiative&logoColor=fff)](https://opensource.org/licenses/MIT)
 

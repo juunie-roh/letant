@@ -12,7 +12,7 @@ import { assertDefined } from "@/utils";
 
 import CoreError from "./error";
 import Plugin from "./plugin";
-import Tree from "./tree";
+import Tree from "./tree/tree";
 
 declare namespace PluginHandler {
   export type ParseResult = {
