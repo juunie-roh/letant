@@ -1,6 +1,6 @@
 import { NodeId, NodePath } from "@/common/branded-types";
-import { defined } from "@/common/defined";
 import type { Node } from "@/models";
+import { assertDefined } from "@/utils";
 
 import TreeCursor from "./cursor";
 import TreeError from "./error";
@@ -81,7 +81,7 @@ class Tree {
         Tree.encode(NodePath(node.path.slice(0, -1))),
       );
       const siblings = this._children.get(parentId);
-      defined(
+      assertDefined(
         siblings,
         new TreeError(
           "TREE_UNDEFINED_INSTANCE",

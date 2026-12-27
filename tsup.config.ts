@@ -3,8 +3,10 @@ import { defineConfig, type Options } from "tsup";
 const entry: string[] = [
   "src/index.ts",
   "src/config/index.ts",
+  "src/core/index.ts",
   "src/utils/index.ts",
   "src/utils/query/index.ts",
+  "src/workspace/index.ts",
 ];
 
 const jsOptions: Options = {
@@ -14,7 +16,7 @@ const jsOptions: Options = {
   splitting: false,
   treeshake: true,
   minify: true,
-  target: ["node22", "node24", "node25"],
+  target: ["node22", "node24", "node26"],
   sourcemap: false,
 };
 
@@ -39,6 +41,6 @@ export default defineConfig([
       dts: format === "cjs" ? ".d.ts" : ".d.mts",
     }),
     splitting: false,
-    target: ["node22", "node24", "node25"],
+    target: ["node22", "node24", "node26"],
   },
 ]);

@@ -22,14 +22,15 @@
   "engines": {
     "node": "^22.13.0 || >=24"
   },
+  "peerDependencies": {
+    "letant": "workspace:*"
+  },
   "dependencies": {
-    "@commander-js/extra-typings": "^15.1.0",
-    "commander": "^15.1.0",
-    "letant": "workspace:*",
-    "tree-sitter": "^0.25.1"
+    "commander": "^15.1.0"
   },
   "devDependencies": {
-    "@types/node": "^26.6.6",
+    "@commander-js/extra-typings": "^15.1.0",
+    "@types/node": "^26.6.11",
     "tsup": "^8.5.1",
     "typescript": "^6.0.3"
   }

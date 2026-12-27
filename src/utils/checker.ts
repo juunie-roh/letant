@@ -1,5 +1,6 @@
 import type Parser from "tree-sitter";
 
+import { LetantError } from "@/common/error";
 import type { Plugin } from "@/core";
 
 /**
@@ -29,6 +30,27 @@ export function isTreeSitterLanguageRecord(
     Object.values(target).length > 0 &&
     Object.values(target).every(isTreeSitterLanguage)
   );
+}
+
+/**
+ * Coerces the target to be true.
+ */
+export function assertDefined(
+  target: boolean,
+  error?: LetantError,
+): asserts target;
+/**
+ * Coerces the target to be defined.
+ */
+export function assertDefined<T>(
+  target: T | null | undefined,
+  error?: LetantError,
+): asserts target is T;
+
+export function assertDefined(target: any, error?: LetantError) {
+  if (target === false || target === null || typeof target === "undefined") {
+    throw error ?? new Error("Unspecified undefined error");
+  }
 }
 
 /**

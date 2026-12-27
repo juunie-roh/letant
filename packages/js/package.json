@@ -45,11 +45,11 @@
   },
   "devDependencies": {
     "@arethetypeswrong/cli": "^0.18.5",
-    "@types/node": "^26.6.6",
+    "@types/node": "^26.6.11",
     "letant": "workspace:^",
     "tree-sitter-javascript": "^0.25.0",
     "tsup": "^8.5.1",
     "typescript": "^6.0.3",
-    "vitest": "^4.1.12"
+    "vitest": "^5.1.2"
   }
 }
